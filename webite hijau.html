@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar TOTE | Empowering Minds, Evolving Strategies</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            background-color: #f4fff4;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background-color: #fff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .logo span {
+            color: #4CAF50;
+        }
+
+        nav a {
+            margin: 0 1rem;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .btn-primary {
+            background-color: #4CAF50;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #3d9140;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 3rem 2rem;
+            flex-wrap: wrap;
+            background-color: #e8f5e9;
+        }
+        .hero img {
+            width: 350px;
+            border-radius: 10px;
+        }
+        .hero-content {
+            max-width: 500px;
+        }
+        .hero-content h1 {
+            font-size: 2.5rem;
+            color: #4CAF50;
+        }
+        .hero-content p {
+            margin-top: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* PRODUK */
+        .produk {
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+        .produk-card {
+            max-width: 400px;
+            margin: 2rem auto;
+            padding: 1.5rem;
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .produk-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .harga {
+            font-weight: bold;
+            color: #4CAF50;
+        }
+        .btn-secondary {
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            padding: 0.6rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 0.5rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn-secondary:hover {
+            background-color: #3d9140;
+        }
+
+        /* USP */
+        .usp {
+            background-color: #f4fff4;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+        .usp-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        .usp-item {
+            width: 300px;
+            margin: 1rem;
+            padding: 1rem;
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        /* VISI MISI */
+        .visi {
+            padding: 3rem 2rem;
+            background-color: #fff;
+        }
+        .visi h2 {
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #4CAF50;
+        }
+        .visi ul {
+            margin-left: 1.5rem;
+        }
+
+        /* KONTAK */
+        .kontak {
+            background-color: #e8f5e9;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+        .kontak .sosmed a {
+            color: #4CAF50;
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 1rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .hero img {
+                width: 80%;
+                margin-top: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Solar<span>TOTE</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#produk">Produk</a>
+            <a href="#visi">Visi & Misi</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+        <a href="https://instagram.com/solartote" target="_blank" class="btn-primary">Kunjungi IG</a>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Solar TOTE</h1>
+            <p><strong>Empowering Minds, Evolving Strategies</strong></p>
+            <p>Tas modis dari pakaian bekas yang bisa mengisi daya gadget Anda dengan energi matahari.</p>
+            <a href="https://instagram.com/solartote" target="_blank" class="btn-primary">Lihat di Instagram</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1585386959984-a4155223169e?auto=format&fit=crop&w=800&q=80" alt="Solar Tote Bag">
+    </section>
+
+    <!-- PRODUK -->
+    <section id="produk" class="produk">
+        <h2>Produk Unggulan</h2>
+        <div class="produk-card">
+            <img src="https://images.unsplash.com/photo-1618354691373-739b1a80a5b3?auto=format&fit=crop&w=800&q=80" alt="Solar Tote">
+            <h3>Solar Tote Classic</h3>
+            <p>Tas hasil daur ulang pakaian bekas dengan panel surya mini dan port USB charging. Ideal untuk aktivitas outdoor dan gaya hidup modern.</p>
+            <p class="harga">Rp350.000 – Rp450.000</p>
+            <a href="https://instagram.com/solartote" target="_blank" class="btn-secondary">🛍 Pesan via Instagram</a>
+        </div>
+    </section>
+
+    <!-- USP -->
+    <section class="usp">
+        <h2>Mengapa Solar TOTE?</h2>
+        <div class="usp-grid">
+            <div class="usp-item">
+                <h3>🌞 Teknologi Hijau</h3>
+                <p>Mengubah energi matahari menjadi daya listrik portabel untuk gadget Anda.</p>
+            </div>
+            <div class="usp-item">
+                <h3>👕 Upcycling Fashion</h3>
+                <p>Menghidupkan kembali pakaian bekas menjadi desain tas baru yang estetis dan fungsional.</p>
+            </div>
+            <div class="usp-item">
+                <h3>🤝 Dampak Sosial</h3>
+                <p>Memberdayakan UMKM dan komunitas lokal dalam proses produksi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- VISI & MISI -->
+    <section id="visi" class="visi">
+        <h2>Visi & Misi</h2>
+        <h3>Visi</h3>
+        <p>Menjadi pelopor dalam pengembangan produk fashion inovatif dan ramah lingkungan di Indonesia.</p>
+
+        <h3>Misi</h3>
+        <ul>
+            <li>Menghadirkan produk berkualitas tinggi yang menggabungkan teknologi, desain, dan keberlanjutan.</li>
+            <li>Memberdayakan komunitas lokal melalui pelibatan UMKM dan pelajar kreatif.</li>
+            <li>Mempopulerkan budaya upcycling sebagai gaya hidup baru yang bernilai ekonomi dan sosial.</li>
+        </ul>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>📍 Palembang, Indonesia</p>
+        <p>📧 Email: solartote@gmail.com</p>
+        <div class="sosmed">
+            <a href="https://instagram.com/solartote" target="_blank">Instagram</a> | 
+            <a href="#">TikTok</a> | 
+            <a href="#">Shopee</a> | 
+            <a href="#">Tokopedia</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Solar TOTE. All rights reserved.</p>
+        <p><em>Empowering Minds, Evolving Strategies.</em></p>
+    </footer>
+</body>
+</html>
